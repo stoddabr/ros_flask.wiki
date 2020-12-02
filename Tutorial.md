@@ -38,7 +38,7 @@ This tutorial combines software tools from robotics and web development to make 
 
 Here’s a high-level networking diagram* that showing one implementation. It illistraits the main interactions between the systems. This tutorial uses Python but a similar approach may work for C++ ROS systems with a ROS node [server written in that language](https://ncona.com/2019/04/building-a-simple-server-with-cpp/). The server both serves the website to the end-user’s browser, and acts as an intermediary between the website and ROS.
 
-![Networking Diagram](https://drive.google.com/file/d/1uXXDNPdmUokk9ZpRj9gMNwrmgiJWcpwc/view?usp=sharing)
+![Networking Diagram](https://github.com/stoddabr/ros_flask/blob/master/ChairBot%20networking%20proposal%20(1).png)
 
 *From a publication under submission.
 
