@@ -45,7 +45,7 @@ Here’s a high-level networking diagram* that showing one implementation. It il
 
 ## BYOR (bring your own robot) 
 
-The requirements for the robots to work with this technology stack is that it runs ROS, and 
+The requirements for the robots to work with this technology stack is that it runs ROS and can connect to an internet router.
 
 
 ## Server
