@@ -1,4 +1,4 @@
-<!-- Copy and paste the converted output. -->
+<!-- Copy and paste the converted output. 
 
 
 <p style="color: red; font-weight: bold">>>>>>  gd2md-html alert:  ERRORs: 0; WARNINGs: 1; ALERTS: 1.</p>
@@ -7,7 +7,7 @@
 <p style="color: red; font-weight: bold">Links to alert messages:</p><a href="#gdcalert1">alert1</a>
 
 <p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
-
+-->
 
 
 # Controlling ROS Robots Over the Internet with HTTP Tunneling 
