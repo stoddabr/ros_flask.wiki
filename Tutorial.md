@@ -71,7 +71,7 @@ In my implementation, I added code to the Flask server which translated HTTP req
 <p>
 -<a href="https://github.com/stoddabr/chairbot_server">ChairBot example</a> that can be used
    </td>
-   <td>-Requires writing custom 
+   <td>-Requires writing custom routes
 <p>
 -Website must query the server for updates
    </td>
