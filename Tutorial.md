@@ -27,7 +27,7 @@ TLDR: This is what you will need and need to do
 
 
 1. **BYOR (bring your own robot)** that’s running ROS
-2. Setup a **Server **that runs ROS (using [a Flask server node](https://github.com/stoddabr/ros_flask) or [a roslibjs socket](http://wiki.ros.org/roslibjs)) 
+2. Setup a **Server** that runs ROS (using [a Flask server node](https://github.com/stoddabr/ros_flask) or [a roslibjs socket](http://wiki.ros.org/roslibjs)) 
 3. Build a **Website UI** that sends user input to the server (using HTML/CSS/JavaScript)
 4. Use a **HTTP tunnel** to access the server from anywhere on Earth (using [Ngrok](https://ngrok.com/))
 
