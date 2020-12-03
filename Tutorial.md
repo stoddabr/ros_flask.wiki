@@ -11,7 +11,7 @@
 
 
 # Controlling ROS Robots Over the Internet with HTTP Tunneling 
-
+By Brett Stoddard, written 12/2/2020
 
 # Background
 
